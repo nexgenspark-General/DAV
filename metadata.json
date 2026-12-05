@@ -1,0 +1,6 @@
+{
+  "name": "DÁV Haute Skincare — L'Expérience Runway Éclat",
+  "description": "Boutique immersive et lookbook 3D en profondeur pour DÁV Skincare : Double Glutathione, Papaya Brightening Oil et Honey Soap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
